@@ -32,3 +32,20 @@ This repository showcases my technical learning, practical assignments, automati
 
 **DeveloperPortfolio:** A collection of my academic work and technical projects developed during my B.Tech CSE journey.
 
+## Career Goal
+
+My career goal is to become a Data Scientist or AI Engineer.
+I am currently learning Python, Linux, Git, data analysis and
+Artificial Intelligence.
+
+## Portfolio Website
+
+My personal portfolio website is available through GitHub Pages.
+
+## Resume
+
+[View My Resume](Portfolio/resume.pdf)
+
+## Learning Roadmap
+
+[View My Data Science & AI Roadmap](Portfolio/learning_roadmap.md)
