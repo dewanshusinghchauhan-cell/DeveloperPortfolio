@@ -1,0 +1,52 @@
+===== HOME DIRECTORY CONTENTS =====
+total 52
+drwxr-x--- 6 Deepak_1503 Deepak_1503 4096 Nov 18 16:28 .
+drwxr-xr-x 3 root        root        4096 Nov 18 14:58 ..
+-rw------- 1 Deepak_1503 Deepak_1503 1733 Nov 19 04:09 .bash_history
+-rw-r--r-- 1 Deepak_1503 Deepak_1503  220 Nov 18 14:58 .bash_logout
+-rw-r--r-- 1 Deepak_1503 Deepak_1503 3771 Nov 18 14:58 .bashrc
+drwxr-x--- 4 Deepak_1503 Deepak_1503 4096 Nov 18 15:01 .cache
+drwxr-x--- 3 Deepak_1503 Deepak_1503 4096 Nov 18 15:01 .config
+drwxr-xr-x 7 Deepak_1503 Deepak_1503 4096 Nov 18 16:52 .git
+-rw-r--r-- 1 Deepak_1503 Deepak_1503   57 Nov 18 16:28 .gitconfig
+drwxr-xr-x 2 Deepak_1503 Deepak_1503 4096 Nov 18 15:01 .landscape
+-rw-r--r-- 1 Deepak_1503 Deepak_1503    0 Dec  6 13:33 .motd_shown
+-rw-r--r-- 1 Deepak_1503 Deepak_1503  807 Nov 18 14:58 .profile
+-rw-r--r-- 1 Deepak_1503 Deepak_1503 5645 Nov 18 16:25 users.json
+===== RUNNING PROCESSES =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.6  0.4  24224 15372 ?        Ss   13:32   0:04 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  13:32   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   13:32   0:00 init-watcher
+root           8  0.0  0.0   3820  2292 hvc0     Sl+  13:32   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          63  0.1  0.5  50708 20208 ?        S<s  13:32   0:01 /usr/lib/systemd/systemd-journald
+systemd+      96  0.0  0.3  22416 14440 ?        Ss   13:32   0:00 /usr/lib/systemd/systemd-resolved
+root         110  0.4  0.3  34728 11940 ?        Ss   13:32   0:02 /usr/lib/systemd/systemd-udevd
+root         131  0.0  0.0   2888  1952 ?        Ss   13:32   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         132  0.0  0.0   4472  3048 ?        Ss   13:32   0:00 /usr/sbin/cron -f -P
+===== DISK USAGE =====
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.8G     0  1.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            1.8G  4.0K  1.8G   1% /mnt/wsl
+drivers         256G  143G  113G  56% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            1.8G   36K  1.8G   1% /mnt/wslg
+none            1.8G     0  1.8G   0% /usr/lib/wsl/lib
+rootfs          1.8G  3.4M  1.8G   1% /init
+none            1.8G  516K  1.8G   1% /run
+none            1.8G     0  1.8G   0% /run/lock
+none            1.8G     0  1.8G   0% /run/shm
+none            1.8G  104K  1.8G   1% /mnt/wslg/versions.txt
+none            1.8G  104K  1.8G   1% /mnt/wslg/doc
+C:\             256G  143G  113G  56% /mnt/c
+D:\             220G  1.2G  219G   1% /mnt/d
+tmpfs           1.8G     0  1.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           354M   12K  354M   1% /run/user/1000
+===== MEMORY USAGE =====
+               total        used        free      shared  buff/cache   available
+Mem:           3.5Gi       486Mi       2.9Gi       4.1Mi       191Mi       3.0Gi
+Swap:          1.0Gi          0B       1.0Gi
